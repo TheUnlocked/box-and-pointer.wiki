@@ -10,7 +10,7 @@ An example of including these three tags might look like this:
 ```html
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jsPlumb/2.11.2/js/jsplumb.min.js"></script>
 <link id="box-and-pointer-style" rel="stylesheet" href="./box-and-pointer/box-and-pointer.css" />
-<script src="./box-and-pointer/box-and-pointer.js" type="module"></script>
+<script src="./box-and-pointer/box-and-pointer.js"></script>
 ```
 
 # Usage
