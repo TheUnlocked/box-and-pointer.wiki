@@ -1,5 +1,5 @@
 # Setup
-First, [download the latest box-and-pointer release](https://github.com/TheUnlocked/box-and-pointer/releases).
+First, [download the latest box-and-pointer release](https://github.com/TheUnlocked/box-and-pointer/releases/latest).
 
 You need to include three things in the `<head>` of your web page in order for the `<box-and-pointer>` tag to work.
 1. You need a `<script>` tag referencing `jsplumb.js`. You might get this by downloading the file from [the repository](https://github.com/jsplumb/jsplumb/tree/master/dist/js), or by fetching it from [a CDN](https://cdnjs.com/libraries/jsPlumb). The `.min.js` version is recommended.
