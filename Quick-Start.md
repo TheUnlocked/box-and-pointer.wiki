@@ -48,6 +48,6 @@ More complex structures can also be built. Any `<pair>` or `<list>` element can 
 ```
 produces  
 ![](https://i.imgur.com/qWYuBO8.png)  
-Note that all tags must be closed, include `<box>` and `<empty>` tags which have no contents.
+Note that all tags must be closed, including `<box>` and `<empty>` tags which may have no contents.
 
 For a detailed explanation of what is allowed in a `<box-and-pointer>` element, visit [[Detailed Usage]].
