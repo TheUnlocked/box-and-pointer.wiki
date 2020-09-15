@@ -1,5 +1,5 @@
 ## Definitions
-* A "structured" value is a `<pair>` or `<list>` element, or a parenthesis-enclosed LISP expression.
+* A "structured" value is a `<pair>` or `<list>` element, or an S-expression.
 * An "unstructured" value is a one-word string, a double-quoted string, an `<empty>` element, or a `<box>` element.
 
 ### `<box-and-pointer>`
