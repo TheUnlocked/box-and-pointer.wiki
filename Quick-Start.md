@@ -15,7 +15,7 @@ An example of including these three tags might look like this:
 
 # Usage
 
-To put a box-and-pointer diagram on your site, use the `<box-and-pointer>` custom element. You can build structures using the `<pair>`, `<list>`, `<box>`, and `<empty>` tags inside of a `<box-and-pointer>` element. Additionally, LISP-like structures can be used. As an example, all of these three are the same:
+To put a box-and-pointer diagram on your site, use the `<box-and-pointer>` custom element. You can build structures using the `<pair>`, `<list>`, `<box>`, and `<empty>` tags inside of a `<box-and-pointer>` element. Additionally, S-expressions can be used. As an example, all of these three are the same:
 ```html
 <box-and-pointer>
     <pair>
